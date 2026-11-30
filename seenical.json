@@ -15,6 +15,10 @@
         "zh-hant": {
             "source_dir": "zh-hant",
             "public_path": "/zh-hant/"
+        },
+        "ja": {
+            "source_dir": "ja",
+            "public_path": "/ja/"
         }
     },
     "patch_level": 2,
