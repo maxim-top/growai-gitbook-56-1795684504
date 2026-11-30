@@ -17,5 +17,6 @@
             "public_path": "/zh-hant/"
         }
     },
-    "patch_level": 2
+    "patch_level": 2,
+    "language_selector_signature": "c027278d54e8831c1ae643e3f10b4993922a9ab78a7c858cb8e21e413196616f"
 }
