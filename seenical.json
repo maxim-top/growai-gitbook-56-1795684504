@@ -1,5 +1,6 @@
 {
-    "version": 2,
+    "template": "seenical",
+    "repository_version": 1,
     "default_language": "zh-hans",
     "legacy_root_language": "zh-hans",
     "languages": {
@@ -11,5 +12,6 @@
             "source_dir": "en",
             "public_path": "/en/"
         }
-    }
+    },
+    "patch_level": 2
 }
